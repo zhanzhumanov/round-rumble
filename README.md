@@ -22,22 +22,39 @@
 - Framer Motion
 - Lucide Icons
 
-## Запуск
+## Установка и запуск
 
-```bash
-npm install
-npm run dev
-```
+1.  **Клонируйте репозиторий:**
 
-## Сборка
+    ```bash
+    git clone https://github.com/zhanzhumanov/round-rumble.git
+    cd round-rumble
+    ```
+
+2.  **Установите зависимости:**
+
+    ```bash
+    npm install
+    ```
+
+3.  **Запустите режим разработки:**
+
+    ```bash
+    npm run dev
+    ```
+
+    Откройте [http://localhost:5173](http://localhost:5173) в вашем браузере.
+
+## Сборка для продакшена
+
+Для создания оптимизированной сборки выполните:
 
 ```bash
 npm run build
-npm run preview
 ```
 
-## Линтинг
+Файлы сборки будут находиться в папке `dist`.
 
-```bash
-npm run lint
-```
+## Демонстрация
+
+[https://zhanzhumanov.github.io/round-rumble/](https://zhanzhumanov.github.io/round-rumble/)
